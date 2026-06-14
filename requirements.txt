@@ -1,0 +1,13 @@
+# ── Voice Agent ─────────────────────────────────────────────────
+pyaudio>=0.2.14                  # Microphone input & speaker output
+google-cloud-speech>=2.26.0      # Google STT (streaming)
+google-cloud-texttospeech>=2.17.0 # Google TTS
+google-generativeai>=0.7.2       # Gemini chat + embeddings
+
+# ── RAG Pipeline ─────────────────────────────────────────────────
+langchain-text-splitters>=0.2.2  # RecursiveCharacterTextSplitter
+faiss-cpu>=1.8.0                 # Vector similarity search
+numpy>=1.26.0                    # Array operations
+
+# ── Shared utilities ─────────────────────────────────────────────
+python-dotenv>=1.0.0             # Load .env files
